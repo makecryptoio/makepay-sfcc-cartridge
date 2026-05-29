@@ -1,0 +1,8 @@
+<button type="button"
+        class="btn btn-primary makepay-checkout-button"
+        data-makepay-create-link="${URLUtils.url('MakePay-CreatePaymentLink')}">
+    Pay with MakePay
+</button>
+
+<script src="${URLUtils.staticURL('/js/makepay.js')}" defer></script>
+

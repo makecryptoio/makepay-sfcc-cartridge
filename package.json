@@ -1,0 +1,23 @@
+{
+  "name": "@makepay/sfcc-cartridge",
+  "version": "0.1.0",
+  "description": "Salesforce B2C Commerce SFRA cartridge skeleton for MakePay hosted checkout.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": [
+    "makepay",
+    "sfcc",
+    "salesforce-commerce-cloud",
+    "sfra",
+    "payments",
+    "cartridge"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
+
